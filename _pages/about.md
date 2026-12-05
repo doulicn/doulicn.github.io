@@ -76,7 +76,7 @@ redirect_from:
       </div>
     </li>
     <li class="timeline__item">
-      <div class="timeline__logo"><span class="timeline__badge">SYSU</span></div>
+      <div class="timeline__logo"><img src="{{ base_path }}/images/logos/sysu.png" alt="Sun Yat-sen University logo"></div>
       <div class="timeline__body">
         <h3>B.S. in Marine Science</h3>
         <p class="timeline__org">Sun Yat-sen University (SYSU), Guangzhou, China</p>
