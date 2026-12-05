@@ -15,9 +15,10 @@ redirect_from:
   <div class="home-hero__copy">
     <p class="home-eyebrow">Academic Website</p>
     <h1>Dou Li</h1>
-    <p class="home-lead">Postdoctoral Scholar, Department of Atmospheric and Oceanic Sciences, University of California, Los Angeles. I study coupled physical-biogeochemical processes in coastal and open-ocean systems, using numerical modeling and observations to understand estuarine-shelf ecosystems, coastal upwelling dynamics, and ocean iron fertilization.</p>
+    <p class="home-lead">Postdoctoral Scholar, Department of Atmospheric and Oceanic Sciences, University of California, Los Angeles. I study coupled physical-biogeochemical processes in coastal and open-ocean systems, using numerical modeling and observations to understand estuarine-shelf ecosystems, coastal upwelling dynamics, the biological carbon pump, and ocean iron fertilization.</p>
     <div class="home-actions">
-      <a class="btn btn--primary" href="#publications">View Publications</a>
+      <a class="btn btn--primary" href="#projects">Featured Research</a>
+      <a class="btn btn--inverse" href="{{ base_path }}/publications/">Publications</a>
       <a class="btn btn--inverse" href="#contact">Contact</a>
     </div>
     <ul class="home-links">
@@ -51,7 +52,7 @@ redirect_from:
   <div class="home-grid home-grid--two">
     <div class="home-card">
       <h3>Current Focus</h3>
-      <p>My work centers on how physical ocean dynamics regulate biogeochemical cycling and ecosystem health. This spans hypoxia formation and eutrophication in estuarine-shelf systems, the role of mesoscale and submesoscale eddies in coastal upwelling and primary production, and the physical controls on ocean iron fertilization as a marine carbon dioxide removal strategy.</p>
+      <p>My work centers on how physical ocean dynamics regulate biogeochemical cycling and ecosystem health. This spans hypoxia formation and eutrophication in estuarine-shelf systems, the role of mesoscale and submesoscale eddies in coastal upwelling and primary production, the physical and ecological controls on ocean iron fertilization as a marine carbon dioxide removal strategy, and how particle transport and seabed resuspension shape carbon export and coastal hypoxia.</p>
     </div>
     <div class="home-card">
       <h3>Areas of Interest</h3>
@@ -59,6 +60,7 @@ redirect_from:
         <li>Coupled physical-biogeochemical processes in estuarine-shelf ecosystems (eutrophication, hypoxia)</li>
         <li>Mesoscale and submesoscale dynamics and their biogeochemical impacts in coastal upwelling systems</li>
         <li>Ocean iron fertilization and marine carbon dioxide removal</li>
+        <li>Sinking, lateral transport and seabed resuspension of particulate organic carbon, and their links to export and hypoxia</li>
       </ul>
     </div>
   </div>
@@ -76,6 +78,93 @@ redirect_from:
       <figcaption>Eddy-driven changes in phytoplankton carbon and primary production across the global ocean.</figcaption>
     </figure>
   </div>
+</section>
+
+<section class="home-section" id="projects">
+  <div class="home-section__header">
+    <p class="home-section__eyebrow">Featured Projects</p>
+    <h2>Current Research at UCLA</h2>
+  </div>
+
+  <article class="project" id="iron-fertilization">
+    <div class="project__header">
+      <p class="project__tag">Marine carbon dioxide removal · ExOIS project</p>
+      <h3>Ocean iron fertilization: how circulation and ecosystem state set carbon removal</h3>
+    </div>
+    <div class="home-grid project__body">
+      <div class="home-card">
+        <p>Ocean iron fertilization (OIF) adds iron to iron-limited surface waters to stimulate phytoplankton growth and draw down CO<sub>2</sub>. How much carbon a release actually removes depends on the eddies and fronts that stretch the fertilized patch and on the ecosystem state the patch encounters. As part of the <a href="https://oceaniron.org">Exploring Ocean Iron Solutions (ExOIS)</a> program, I simulate iron releases in the subarctic eastern North Pacific near Ocean Station Papa using nested ROMS&ndash;MARBL physical&ndash;biogeochemical models at 12-, 4- and 1-km resolution.</p>
+        <p>An ensemble of 18 releases, varying in timing, location and resolution, shows that:</p>
+        <ul class="home-list home-list--bulleted">
+          <li>The same 53.6-t iron addition yields 0.4&ndash;7.8&times;10<sup>4</sup> t C of extra CO<sub>2</sub> uptake within two months, a range of about 20 times.</li>
+          <li>Release timing and location matter more than model resolution. Finer resolution increases patch filamentation but does not systematically change the carbon response.</li>
+          <li>Uptake is highest when the patch spreads over a large, phytoplankton-rich water mass (R = 0.79 with background phytoplankton carbon).</li>
+          <li>Iron and carbon budgets are dominated by large, opposing biological uptake and regeneration fluxes, which far exceed physical redistribution. Monitoring must therefore follow the patch adaptively.</li>
+        </ul>
+        <p class="project__refs"><b>Li, D.</b>, Bianchi, D., Damien, P., et al. Background conditions and patch dispersion shape the responses to iron fertilization in the subarctic eastern North Pacific. <i>Geophysical Research Letters</i> (under review).<br>
+        Buesseler, K. O., &hellip; <b>Li, D.</b>, &hellip; (2026). The case for ocean iron fertilization field trials. <i>Dialogues on Climate Change</i>. <a href="https://doi.org/10.1177/29768659261420631">doi:10.1177/29768659261420631</a></p>
+      </div>
+    </div>
+    <div class="home-grid home-grid--three project__figures">
+      <figure class="home-figure">
+        <a href="{{ base_path }}/images/research/oif-domain-patch.jpg"><img src="{{ base_path }}/images/research/oif-domain-patch.jpg" alt="Nested model domains over surface nitrate, distributions of vorticity, strain and vertical velocity, and fertilized-patch occurrence at 1, 4 and 12 km resolution"></a>
+        <figcaption>Nested 12/4/1-km domains over summer surface nitrate. Finer resolution produces sharper submesoscale fronts and a more filamented fertilized patch.</figcaption>
+      </figure>
+      <figure class="home-figure">
+        <a href="{{ base_path }}/images/research/oif-response-timeseries.jpg"><img src="{{ base_path }}/images/research/oif-response-timeseries.jpg" alt="Time series of patch area, iron, nitrate and chlorophyll anomalies, and cumulative POC export and CO2 uptake after a June release"></a>
+        <figcaption>Response to a June release: patch growth, iron and nitrate drawdown, the chlorophyll bloom, and cumulative POC export and CO<sub>2</sub> uptake.</figcaption>
+      </figure>
+      <figure class="home-figure">
+        <a href="{{ base_path }}/images/research/oif-co2-drivers.jpg"><img src="{{ base_path }}/images/research/oif-co2-drivers.jpg" alt="Scatter plots of CO2 uptake against patch area and background phytoplankton carbon across 18 experiments"></a>
+        <figcaption>Across 18 experiments, CO<sub>2</sub> uptake scales with patch area and, more strongly, with the background phytoplankton biomass the patch encounters.</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <article class="project" id="explicit-poc">
+    <div class="project__header">
+      <p class="project__tag">Biological carbon pump · Ocean deoxygenation</p>
+      <h3>Explicit particulate organic carbon: lateral transport and seabed resuspension</h3>
+    </div>
+    <div class="home-grid project__body">
+      <div class="home-card">
+        <p>Most ocean biogeochemical models treat sinking particulate organic carbon (POC) <i>implicitly</i>: particles are remineralized in the same water column and time step in which they form. They cannot be carried sideways by currents, subducted, or resuspended from the seabed. I implemented free and ballast-protected (mineral-associated) POC as <i>prognostic tracers</i> in a 12-km Pacific configuration of ROMS&ndash;MARBL. The tracers are advected, mixed and sunk with a monotone semi-Lagrangian scheme, and a benthic POC pool lets bottom stress resuspend deposited material. Twin experiments with transport or resuspension switched off isolate each process.</p>
+        <ul class="home-list home-list--bulleted">
+          <li><b>Realistic export:</b> 3.36 Pg C yr<sup>&minus;1</sup> at 100 m and 0.44 Pg C yr<sup>&minus;1</sup> at 1000 m, within observation-based estimates. The model matches more than 10<sup>4</sup> sediment-trap and <sup>234</sup>Th fluxes (log-space r = 0.64).</li>
+          <li><b>Lateral transport:</b> changes Pacific-integrated export by only about 5% but moves POC away from the coast. In the California Current System, the surface Ekman layer carries shelf POC offshore during the upwelling season. Shelf hypoxic volume (O<sub>2</sub> &lt; 90 mmol m<sup>&minus;3</sup>) falls by 15% over 2001&ndash;2005 (8&ndash;28% in individual years), with little offshore change.</li>
+          <li><b>Seabed resuspension:</b> returns about 84% of deposited POC to the water column, mainly on wide, energetic shelves (the East and South China Seas, the Sunda Shelf, the Bering and Okhotsk shelves, northern Australia). Burial is roughly halved, while Pacific export and transfer efficiency are essentially unchanged.</li>
+        </ul>
+        <p>Together, these results identify lateral particle transport as a first-order control on coastal hypoxia that implicit particle schemes leave out.</p>
+        <p class="project__refs"><b>Li, D.</b>, et al. Transport of particulate organic carbon relieves shelf hypoxia in the California Current System: Explicit POC in an eddy-permitting ROMS&ndash;MARBL model (in preparation).</p>
+      </div>
+    </div>
+    <div class="project__figures project__figures--stack">
+      <figure class="home-figure home-figure--wide">
+        <a href="{{ base_path }}/images/research/poc-scheme-domain.jpg"><img src="{{ base_path }}/images/research/poc-scheme-domain.jpg" alt="Schematic of explicit free and mineral POC pools and the 12-km Pacific model domain"></a>
+        <figcaption>(a) Explicit free and mineral (ballast-protected) POC pools in ROMS&ndash;MARBL. (b) The 12-km Pacific domain with the K2, OSP and HOT time-series stations. (c) The California Current System analysis region.</figcaption>
+      </figure>
+      <figure class="home-figure home-figure--wide">
+        <a href="{{ base_path }}/images/research/poc-export-maps.jpg"><img src="{{ base_path }}/images/research/poc-export-maps.jpg" alt="Maps of POC flux at 100 m with and without lateral transport and their difference"></a>
+        <figcaption>POC export at 100 m with and without lateral transport. Transport removes POC from the coastal band and the equatorial upwelling and redistributes it offshore.</figcaption>
+      </figure>
+    </div>
+    <div class="home-grid home-grid--two project__figures">
+      <figure class="home-figure">
+        <a href="{{ base_path }}/images/research/poc-ccs-hypoxia.jpg"><img src="{{ base_path }}/images/research/poc-ccs-hypoxia.jpg" alt="Change in hypoxic boundary depth, sinking POC flux into hypoxic water and oxygen consumption in the California Current System, with POC budgets"></a>
+        <figcaption>California Current System: with transport, less POC sinks into hypoxic water on the shelf and less oxygen is consumed there, so shelf hypoxic volume shrinks.</figcaption>
+      </figure>
+      <figure class="home-figure">
+        <a href="{{ base_path }}/images/research/poc-shelf-hypoxia-timeseries.jpg"><img src="{{ base_path }}/images/research/poc-shelf-hypoxia-timeseries.jpg" alt="Monthly shelf and offshore hypoxic volume in the California Current System, 2001 to 2005"></a>
+        <figcaption>Monthly shelf and offshore hypoxic volume, 2001&ndash;2005. Transport reduces shelf hypoxia in every month.</figcaption>
+      </figure>
+    </div>
+    <div class="project__figures project__figures--stack">
+      <figure class="home-figure home-figure--wide">
+        <a href="{{ base_path }}/images/research/poc-resuspension.jpg"><img src="{{ base_path }}/images/research/poc-resuspension.jpg" alt="Maps of bottom stress, POC deposition, resuspension and benthic store exchange across the Pacific"></a>
+        <figcaption>Seabed resuspension. Where bottom stress exceeds 0.1 Pa (cyan), deposited POC (about 2.5 Pg C yr<sup>&minus;1</sup>) is largely resuspended, mostly on the wide shelves of the western Pacific and the Bering Sea.</figcaption>
+      </figure>
+    </div>
+  </article>
 </section>
 
 {% comment %}
