@@ -15,7 +15,7 @@ redirect_from:
   <div class="home-hero__copy">
     <p class="home-eyebrow">Academic Website</p>
     <h1>Dou Li</h1>
-    <p class="home-lead">Postdoctoral Scholar, Department of Atmospheric and Oceanic Sciences, University of California, Los Angeles. I study coupled physical-biogeochemical processes in coastal and open-ocean systems, using numerical modeling and observations to understand estuarine-shelf ecosystems, coastal upwelling dynamics, the biological carbon pump, and explore the effectiveness of marine carbon dioxide removal strategies, particularly ocean iron fertilization.</p>
+    <p class="home-lead">Postdoctoral Scholar, Department of Atmospheric and Oceanic Sciences, University of California, Los Angeles. </p>
     <div class="home-actions">
       <a class="btn btn--primary" href="#projects">Featured Research</a>
       <a class="btn btn--inverse" href="{{ base_path }}/publications/">Publications</a>
@@ -39,8 +39,7 @@ redirect_from:
     <h2>About</h2>
   </div>
   <div class="home-card">
-    <p>I am a Postdoctoral Scholar in the Department of Atmospheric and Oceanic Sciences at UCLA, working with Prof. Daniele Bianchi. Before joining UCLA, I was a Postdoctoral Associate at Boston University's Department of Earth &amp; Environment, advised by Prof. Xiaozhou Ruan. I received my Ph.D. in Marine Environmental Science from the Hong Kong University of Science and Technology (HKUST) in 2022, advised by Prof. Jianping Gan, and my B.S. in Marine Science from Sun Yat-sen University in 2017.</p>
-    <p>My research combines regional ocean modeling (ROMS) with observational data to understand how physical processes — from basin-scale circulation down to submesoscale eddies and fronts — shape biogeochemical cycling, hypoxia, and productivity in coastal and open-ocean systems.</p>
+    <p>My research investigates how ocean physical processes, from basin-scale circulation to mesoscale and submesoscale eddies and fronts, regulate biogeochemical cycling in coastal and open-ocean systems. By integrating regional ocean modeling (ROMS) with observations, I seek to understand the physical–biogeochemical mechanisms underlying estuarine–shelf ecosystem dynamics, particularly eutrophication and hypoxia, coastal upwelling, and the biological carbon pump, and to assess the effectiveness of marine carbon dioxide removal strategies such as ocean iron fertilization.</p>
   </div>
 </section>
 
