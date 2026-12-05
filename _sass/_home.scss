@@ -256,6 +256,26 @@
   max-height: 24rem;
 }
 
+/* Rows of figures share one height: each figure's width is proportional to
+   its aspect ratio (--ar = width / height, set inline in about.md) */
+.project__figures--row {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+
+.project__figures--row .home-figure {
+  flex: var(--ar, 1) 1 0;
+  min-width: 0;
+}
+
+.project__figures.project__figures--row .home-figure img {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  padding: 0;
+}
+
 .home-figure a img {
   transition: box-shadow 0.2s ease;
 }
@@ -265,6 +285,10 @@
 }
 
 @media (max-width: 900px) {
+  .project__figures--row {
+    flex-direction: column;
+  }
+
   .home-hero,
   .home-grid--two,
   .home-grid--three {
