@@ -172,6 +172,86 @@
   font-weight: 600;
 }
 
+/* Bio timeline */
+.timeline {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline__item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+  padding: 0.9rem 0;
+}
+
+.timeline__item + .timeline__item {
+  border-top: 1px solid #e5ecef;
+}
+
+.timeline__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.5rem;
+  height: 4.5rem;
+  padding: 0.4rem;
+  background: #ffffff;
+  border: 1px solid #d8e0e5;
+  border-radius: 0.9rem;
+}
+
+.timeline__logo img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.timeline__badge {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #1f6f8b;
+}
+
+.timeline__body h3 {
+  margin: 0 0 0.15rem;
+  font-size: 1.1rem;
+}
+
+.timeline__date {
+  margin: 0 0 0.2rem;
+  color: #1f6f8b;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.timeline__org,
+.timeline__detail {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.timeline__detail {
+  color: #5c6b73;
+}
+
+.timeline .timeline__body > * {
+  margin-top: 0;
+  margin-bottom: 0.2rem;
+}
+
+.timeline .timeline__body > *:last-child {
+  margin-bottom: 0;
+}
+
 /* Featured projects */
 .project {
   margin-top: 1.5rem;
