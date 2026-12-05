@@ -44,36 +44,45 @@ redirect_from:
     <li class="timeline__item">
       <div class="timeline__logo"><img src="{{ base_path }}/images/logos/ucla.png" alt="UCLA logo"></div>
       <div class="timeline__body">
-        <p class="timeline__date">Mar 2025 &ndash; present</p>
         <h3>Postdoctoral Scholar</h3>
         <p class="timeline__org">Department of Atmospheric and Oceanic Sciences, University of California, Los Angeles, CA, USA</p>
-        <p class="timeline__detail">Advisor: Prof. Daniele Bianchi</p>
+      </div>
+      <div class="timeline__meta">
+        <p class="timeline__date">Mar 2025 &ndash; present</p>
+        <p class="timeline__advisor"><span>Advisor</span>Prof. Daniele Bianchi</p>
       </div>
     </li>
     <li class="timeline__item">
       <div class="timeline__logo"><img src="{{ base_path }}/images/logos/bu.png" alt="Boston University logo"></div>
       <div class="timeline__body">
-        <p class="timeline__date">Jul 2022 &ndash; Feb 2025</p>
         <h3>Postdoctoral Associate</h3>
         <p class="timeline__org">Department of Earth &amp; Environment, Boston University, Boston, MA, USA</p>
-        <p class="timeline__detail">Advisor: Prof. Xiaozhou Ruan</p>
+      </div>
+      <div class="timeline__meta">
+        <p class="timeline__date">Jul 2022 &ndash; Feb 2025</p>
+        <p class="timeline__advisor"><span>Advisor</span>Prof. Xiaozhou Ruan</p>
       </div>
     </li>
     <li class="timeline__item">
       <div class="timeline__logo"><img src="{{ base_path }}/images/logos/hkust.png" alt="HKUST logo"></div>
       <div class="timeline__body">
-        <p class="timeline__date">Aug 2017 &ndash; Jun 2022</p>
         <h3>Ph.D. in Marine Environmental Science</h3>
         <p class="timeline__org">The Hong Kong University of Science and Technology (HKUST), Hong Kong SAR, China</p>
-        <p class="timeline__detail">Advisor: Prof. Jianping Gan. Thesis: <i>Biophysical Dynamics on the Hypoxia Formation and Variability in the Pearl River Estuary: Observational and Modeling Studies</i></p>
+        <p class="timeline__detail">Thesis: <i>Biophysical Dynamics on the Hypoxia Formation and Variability in the Pearl River Estuary: Observational and Modeling Studies</i></p>
+      </div>
+      <div class="timeline__meta">
+        <p class="timeline__date">Aug 2017 &ndash; Jun 2022</p>
+        <p class="timeline__advisor"><span>Advisor</span>Prof. Jianping Gan</p>
       </div>
     </li>
     <li class="timeline__item">
       <div class="timeline__logo"><span class="timeline__badge">SYSU</span></div>
       <div class="timeline__body">
-        <p class="timeline__date">Sep 2013 &ndash; Jul 2017</p>
         <h3>B.S. in Marine Science</h3>
         <p class="timeline__org">Sun Yat-sen University (SYSU), Guangzhou, China</p>
+      </div>
+      <div class="timeline__meta">
+        <p class="timeline__date">Sep 2013 &ndash; Jul 2017</p>
       </div>
     </li>
     </ol>
