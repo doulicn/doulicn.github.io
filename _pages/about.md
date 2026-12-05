@@ -150,7 +150,7 @@ redirect_from:
       </figure>
       <figure class="home-figure" style="--ar: 0.911;">
         <a href="{{ base_path }}/images/research/upwelling-3d-box.jpg"><img src="{{ base_path }}/images/research/upwelling-3d-box.jpg" alt="Three-dimensional view of a wind-driven coastal upwelling simulation over a sloping shelf, with isopycnals outcropping near the coast"></a>
-        <figcaption>Cross-shore structure of the same upwelling simulation, with isopycnals (contours) outcropping near the coast as upwelled water is stirred offshore by eddies.</figcaption>
+        <figcaption>Cross-shore structure of the same upwelling simulation, with isopycnals and passive tracer outcropping near the coast as upwelled water is stirred offshore by eddies.</figcaption>
       </figure>
       <figure class="home-figure" style="--ar: 0.958;">
         <a href="{{ base_path }}/images/research/research-npp.jpg"><img src="{{ base_path }}/images/research/research-npp.jpg" alt="Eddy-driven changes in primary production and global correlation map"></a>
