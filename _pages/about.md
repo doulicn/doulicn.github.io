@@ -53,7 +53,6 @@ redirect_from:
     <div class="home-card">
       <h3>Current Focus</h3>
       <p>I study how the physical environment, from basin-scale circulation to submesoscale eddies and fronts, sets the supply of nutrients and iron to phytoplankton and redistributes plankton and particles, and how this shapes primary production, oxygen and the biological carbon pump. I combine coupled physical&ndash;biogeochemical models (ROMS coupled with BEC, MARBL and NPZD) with cruise, satellite, float and imaging observations, increasingly integrated through machine learning.</p>
-      <p>At UCLA, I run two families of simulations. In the <b>ocean iron fertilization</b> simulations, I use nested 12-, 4- and 1-km ROMS&ndash;BEC models of the subarctic Northeast Pacific to simulate ensembles of iron releases, track the fertilized patch, and close iron and carbon budgets. These experiments show how release timing, location and the background ecosystem set the CO<sub>2</sub> removed. In the <b>explicit POC</b> simulations, I carry sinking particulate organic carbon as prognostic tracers in a 12-km Pacific ROMS&ndash;MARBL model. This lets particles be advected by currents, sink, and be deposited and resuspended at the seabed, so I can quantify how lateral transport and resuspension change carbon export, burial and coastal hypoxia.</p>
     </div>
     <div class="home-card">
       <h3>Areas of Interest</h3>
