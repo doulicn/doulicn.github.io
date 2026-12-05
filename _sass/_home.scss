@@ -244,6 +244,18 @@
   margin-right: auto;
 }
 
+.project__figures--single-wide {
+  max-width: 46rem;
+}
+
+.project__figures--single-wide .home-figure img {
+  max-height: none;
+}
+
+.home-grid--three.project__figures .home-figure img {
+  max-height: 24rem;
+}
+
 .home-figure a img {
   transition: box-shadow 0.2s ease;
 }
