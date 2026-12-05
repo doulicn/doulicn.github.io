@@ -183,7 +183,7 @@
 .timeline__item {
   position: relative;
   display: grid;
-  grid-template-columns: 4.5rem minmax(0, 1fr) 13rem;
+  grid-template-columns: 4.5rem minmax(0, 1fr) max-content;
   gap: 1.25rem;
   align-items: start;
   padding: 0.9rem 0;
@@ -254,6 +254,7 @@
 .timeline__advisor {
   font-size: 0.95rem;
   line-height: 1.45;
+  white-space: nowrap;
 }
 
 .timeline__advisor span {
