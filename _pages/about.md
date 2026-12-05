@@ -80,7 +80,7 @@ redirect_from:
     </div>
     <div class="home-grid project__body">
       <div class="home-card">
-        <p>Ocean iron fertilization (OIF) adds iron to iron-limited surface waters to stimulate phytoplankton growth and draw down CO<sub>2</sub>. How much carbon a release actually removes depends on the eddies and fronts that stretch the fertilized patch and on the ecosystem state the patch encounters. As part of the <a href="https://oceaniron.org">Exploring Ocean Iron Solutions (ExOIS)</a> program, I simulate iron releases in the subarctic eastern North Pacific near Ocean Station Papa using nested ROMS&ndash;BEC physical&ndash;biogeochemical models at 12-, 4- and 1-km resolution.</p>
+        <p>Ocean iron fertilization (OIF) adds iron to iron-limited surface waters to stimulate phytoplankton growth and draw down CO<sub>2</sub>. How much carbon a release actually removes depends on the eddies and fronts that stretch the fertilized patch and on the ecosystem state the patch encounters. As part of the <a href="https://oceaniron.org">Exploring Ocean Iron Solutions (ExOIS)</a> program, this project uses nested ROMS&ndash;BEC physical&ndash;biogeochemical models at 12-, 4- and 1-km horizontal resolution to simulate iron releases in the subarctic eastern North Pacific near Ocean Station Papa. The goal is to quantify how circulation and background ecosystem conditions control the efficiency of OIF.</p>
         <p>An ensemble of 18 releases, varying in timing, location and resolution, shows that:</p>
         <ul class="home-list home-list--bulleted">
           <li>The same 53.6-t iron addition yields 0.4&ndash;7.8&times;10<sup>4</sup> t C of extra CO<sub>2</sub> uptake within two months, a range of about 20 times.</li>
@@ -92,7 +92,7 @@ redirect_from:
         Buesseler, K. O., &hellip; <b>Li, D.</b>, &hellip; (2026). The case for ocean iron fertilization field trials. <i>Dialogues on Climate Change</i>. <a href="https://doi.org/10.1177/29768659261420631">doi:10.1177/29768659261420631</a></p>
       </div>
     </div>
-    <div class="home-grid home-grid--three project__figures">
+    <div class="home-grid home-grid--two project__figures">
       <figure class="home-figure">
         <a href="{{ base_path }}/images/research/oif-domain-patch.jpg"><img src="{{ base_path }}/images/research/oif-domain-patch.jpg" alt="Nested model domains over surface nitrate, distributions of vorticity, strain and vertical velocity, and fertilized-patch occurrence at 1, 4 and 12 km resolution"></a>
         <figcaption>Nested 12/4/1-km domains over summer surface nitrate. Finer resolution produces sharper submesoscale fronts and a more filamented fertilized patch.</figcaption>
@@ -100,10 +100,6 @@ redirect_from:
       <figure class="home-figure">
         <a href="{{ base_path }}/images/research/oif-response-timeseries.jpg"><img src="{{ base_path }}/images/research/oif-response-timeseries.jpg" alt="Time series of patch area, iron, nitrate and chlorophyll anomalies, and cumulative POC export and CO2 uptake after a June release"></a>
         <figcaption>Response to a June release: patch growth, iron and nitrate drawdown, the chlorophyll bloom, and cumulative POC export and CO<sub>2</sub> uptake.</figcaption>
-      </figure>
-      <figure class="home-figure">
-        <a href="{{ base_path }}/images/research/oif-co2-drivers.jpg"><img src="{{ base_path }}/images/research/oif-co2-drivers.jpg" alt="Scatter plots of CO2 uptake against patch area and background phytoplankton carbon across 18 experiments"></a>
-        <figcaption>Across 18 experiments, CO<sub>2</sub> uptake scales with patch area and, more strongly, with the background phytoplankton biomass the patch encounters.</figcaption>
       </figure>
     </div>
   </article>
@@ -115,7 +111,7 @@ redirect_from:
     </div>
     <div class="home-grid project__body">
       <div class="home-card">
-        <p>Most ocean biogeochemical models treat sinking particulate organic carbon (POC) <i>implicitly</i>: particles are remineralized in the same water column and time step in which they form. They cannot be carried sideways by currents, subducted, or resuspended from the seabed. I implemented free and ballast-protected (mineral-associated) POC as <i>prognostic tracers</i> in a 12-km Pacific configuration of ROMS&ndash;MARBL. The tracers are advected, mixed and sunk with a monotone semi-Lagrangian scheme, and a benthic POC pool lets bottom stress resuspend deposited material. Twin experiments with transport or resuspension switched off isolate each process.</p>
+        <p>Most ocean biogeochemical models treat sinking particulate organic carbon (POC) <i>implicitly</i>: particles are remineralized in the same water column and time step in which they form. They cannot be carried sideways by currents, subducted, or resuspended from the seabed. This project implements free and ballast-protected (mineral-associated) POC as <i>prognostic tracers</i> in a 12-km Pacific configuration of ROMS&ndash;MARBL. The tracers are advected, mixed and sunk with a monotone semi-Lagrangian scheme, and a benthic POC pool allows bottom stress to resuspend deposited material. Twin experiments with transport or resuspension switched off isolate each process, to quantify how particle transport and seabed resuspension shape carbon export, burial and coastal hypoxia across the Pacific and in the California Current System.</p>
       </div>
     </div>
     <div class="project__figures project__figures--stack">
@@ -136,15 +132,16 @@ redirect_from:
 
   <article class="project" id="eddies-upwelling">
     <div class="project__header">
-      <p class="project__tag">Boston University &amp; UCLA · NSF OCE-2343008 · 2022&ndash;2025</p>
+      <p class="project__tag">Boston University · NSF OCE-2343008 · 2022&ndash;2025</p>
       <h3>Physical and biological impacts of eddies in coastal upwelling systems</h3>
     </div>
     <div class="home-grid project__body">
       <div class="home-card">
-        <p>Wind-driven coastal upwelling is classically explained by surface Ekman transport, yet the circulation, nutrient distributions and primary production of upwelling systems cannot be understood without eddies. At Boston University, I combined a theoretical Eulerian-mean framework with Lagrangian float tracking in process-oriented simulations. This showed that the pathways by which bottom water reaches the surface over sloping topography are set by competition between the Eulerian-mean and eddy-induced circulations, which varies with the slope Burger number. This work laid the foundation for the NSF project <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2343008"><i>Toward a More Complete Understanding of Coastal Upwelling Dynamics</i></a> (OCE-2343008, PI: Xiaozhou Ruan). Passive-tracer experiments then quantified the two main routes of nutrient supply, residual advection and eddy stirring, across upwelling regimes. Applying a carbon budget to the California Current System, we showed that eddies enhance offshore primary production, by stimulating local production and by exporting coastal phytoplankton offshore, while suppressing it near the coast.</p>
-        <p class="project__refs"><b>Li, D.</b>, &amp; Ruan, X. (2024). <i>Journal of Physical Oceanography</i>, 54(1), 63&ndash;79. <a href="https://doi.org/10.1175/JPO-D-23-0098.1">doi:10.1175/JPO-D-23-0098.1</a><br>
-        <b>Li, D.</b>, Wei, H., &amp; Ruan, X. (2025). <i>Journal of Physical Oceanography</i>, 55(1), 29&ndash;42. <a href="https://doi.org/10.1175/JPO-D-24-0066.1">doi:10.1175/JPO-D-24-0066.1</a><br>
-        <b>Li, D.</b>, Ruan, X., Pham, A., Damien, P., &amp; Bianchi, D. (2025). <i>Geophysical Research Letters</i>, 52(19), e2025GL118614. <a href="https://doi.org/10.1029/2025GL118614">doi:10.1029/2025GL118614</a></p>
+        <p>Wind-driven coastal upwelling is classically explained by surface Ekman transport, yet mesoscale eddies play a fundamental role in regulating circulation, nutrient distributions, and primary production. This project investigates the physical and biogeochemical mechanisms through which eddies shape coastal upwelling systems, integrating theoretical frameworks, process-oriented numerical simulations, Lagrangian particle tracking, and regional biogeochemical modeling.</p>
+        <p>By combining an Eulerian-mean theoretical framework with Lagrangian float tracking, this research reveals how the interplay between Eulerian-mean and eddy-induced circulations regulates the pathways of bottom water reaching the surface over sloping topography, with the relative importance of these circulations governed by the slope Burger number. Passive-tracer experiments further quantify the relative contributions of residual advection and eddy stirring to nutrient supply across different upwelling regimes. Extending these mechanistic insights to the California Current System, carbon budget analyses demonstrate how eddies redistribute biological productivity, enhancing offshore primary production through both stimulation of local production and offshore transport of coastal phytoplankton, while suppressing nearshore production. Together, this project advances our mechanistic understanding of physical–biogeochemical coupling in coastal upwelling systems and highlights the importance of resolving eddy-driven processes in predicting marine ecosystem productivity and carbon cycling.</p>
+        <p class="project__refs"><b>Li, D.</b>, &amp; Ruan, X. (2024). On the pathways of wind-driven coastal upwelling: Nonlinear momentum flux and baroclinic instability. <i>Journal of Physical Oceanography</i>, 54(1), 63&ndash;79. <a href="https://doi.org/10.1175/JPO-D-23-0098.1">doi:10.1175/JPO-D-23-0098.1</a><br>
+        <b>Li, D.</b>, Wei, H., &amp; Ruan, X. (2025). The importance of eddy stirring in wind-driven coastal upwelling. <i>Journal of Physical Oceanography</i>, 55(1), 29&ndash;42. <a href="https://doi.org/10.1175/JPO-D-24-0066.1">doi:10.1175/JPO-D-24-0066.1</a><br>
+        <b>Li, D.</b>, Ruan, X., Pham, A., Damien, P., &amp; Bianchi, D. (2025). Role of eddies in primary production in the California Current System. <i>Geophysical Research Letters</i>, 52(19), e2025GL118614. <a href="https://doi.org/10.1029/2025GL118614">doi:10.1029/2025GL118614</a></p>
       </div>
     </div>
     <div class="home-grid home-grid--two project__figures">
@@ -166,15 +163,16 @@ redirect_from:
     </div>
     <div class="home-grid project__body">
       <div class="home-card">
-        <p>Hypoxia (dissolved oxygen below 2 mg L<sup>&minus;1</sup>) has intensified in the coastal transition zone off the Pearl River Estuary. Most earlier studies focused on excess nutrients and organic matter but overlooked the role of the dynamic circulation. As part of the <a href="https://ocean.hkust.edu.hk/">OCEAN-HK</a> project (T21-602/16-R, PI: Jianping Gan), I combined data from 14 cruises, two of which I sailed on, with a ROMS-based physical&ndash;biogeochemical model. I extended its nitrogen-based ecosystem module to include riverine particulate and dissolved organic matter and the filter feeding of cultured oysters. With this framework, I identified vortex-induced convergence, prolonged residence time and the accumulation of nutrients and organic matter as key drivers of hypoxia. We quantified the contributions of organic matter from the subsurface chlorophyll maximum and from riverine and marine sources. We then predicted how hypoxia responds to variable forcing and climate change, identifying shellfish aquaculture as a promising complement to nutrient reduction. The observations and simulations feed into <a href="https://ocean.hkust.edu.hk:8443/SiteMapApi/new/index.jsp">WavyOcean</a>, a &ldquo;dynamic digital mirror&rdquo; of the Greater Bay Area that supports researchers and policymakers.</p>
-        <p class="project__refs"><b>Li, D.</b>, et al. (2020). <i>JGR: Oceans</i>, 125(8), e2020JC016178. <a href="https://doi.org/10.1029/2020JC016178">doi:10.1029/2020JC016178</a> (issue cover)<br>
-        <b>Li, D.</b>, et al. (2021). <i>JGR: Oceans</i>, 126(2), e2020JC016700. <a href="https://doi.org/10.1029/2020JC016700">doi:10.1029/2020JC016700</a><br>
-        <b>Li, D.</b>, et al. (2023). <i>Water Research</i>, 240, 120063. <a href="https://doi.org/10.1016/j.watres.2023.120063">doi:10.1016/j.watres.2023.120063</a><br>
-        Yu, L., et al. (2021). <i>Limnology and Oceanography</i>, 66(2), 452&ndash;468. <a href="https://doi.org/10.1002/lno.11616">doi:10.1002/lno.11616</a><br>
-        Yu, L., et al. (2025). <i>Environmental Science &amp; Technology</i>, 59(35), 18687&ndash;18695. <a href="https://doi.org/10.1021/acs.est.5c06682">doi:10.1021/acs.est.5c06682</a></p>
+        <p>Driven by excess nutrient loading and exacerbated by warming-induced stratification, hypoxia (dissolved oxygen below 2 mg L<sup>&minus;1</sup>) has intensified in the coastal transition zone off the Pearl River Estuary. Earlier studies focused on the cycling of excess nutrients and organic matter but largely overlooked the role of the dynamic circulation. As part of the <a href="https://ocean.hkust.edu.hk/">OCEAN-HK</a> project (T21-602/16-R, PI: Jianping Gan), this project investigates the coupled physical&ndash;biological drivers of hypoxia and evaluates strategies for its mitigation. It integrates data from 14 cruises with a ROMS-based physical&ndash;biogeochemical model whose nitrogen-based ecosystem module was extended to include riverine particulate and dissolved organic matter and the filter feeding of cultured oysters.</p>
+        <p>This observational&ndash;modeling framework identifies vortex-induced convergence, prolonged residence time and the accumulation of nutrients and organic matter as key drivers of hypoxia formation. It also quantifies how organic matter from the subsurface chlorophyll maximum and from riverine and marine sources contributes to oxygen depletion. Scenario simulations predict how hypoxia responds to variable forcing and climate change, and identify shellfish aquaculture as a promising complement to nutrient reduction. The observations and simulations are integrated into <a href="https://ocean.hkust.edu.hk:8443/SiteMapApi/new/index.jsp">WavyOcean</a>, a &ldquo;dynamic digital mirror&rdquo; of the Guangdong&ndash;Hong Kong&ndash;Macau Greater Bay Area that supports both research and policymaking.</p>
+        <p class="project__refs"><b>Li, D.</b>, et al. (2020). Vortex and biogeochemical dynamics for the hypoxia formation within the coastal transition zone off the Pearl River Estuary. <i>JGR: Oceans</i>, 125(8), e2020JC016178. <a href="https://doi.org/10.1029/2020JC016178">doi:10.1029/2020JC016178</a> (issue cover)<br>
+        <b>Li, D.</b>, et al. (2021). Spatiotemporal development and dissipation of hypoxia induced by variable wind-driven shelf circulation off the Pearl River Estuary. <i>JGR: Oceans</i>, 126(2), e2020JC016700. <a href="https://doi.org/10.1029/2020JC016700">doi:10.1029/2020JC016700</a><br>
+        <b>Li, D.</b>, et al. (2023). Hypoxia formation triggered by the organic matter from subsurface chlorophyll maximum in a large estuary&ndash;shelf system. <i>Water Research</i>, 240, 120063. <a href="https://doi.org/10.1016/j.watres.2023.120063">doi:10.1016/j.watres.2023.120063</a><br>
+        Yu, L., et al. (2021). Modeling the role of riverine organic matter in hypoxia formation within the coastal transition zone off the Pearl River Estuary. <i>Limnology and Oceanography</i>, 66(2), 452&ndash;468. <a href="https://doi.org/10.1002/lno.11616">doi:10.1002/lno.11616</a><br>
+        Yu, L., et al. (2025). Shellfish aquaculture complements nutrient reduction in mitigating climate-exacerbated coastal hypoxia. <i>Environmental Science &amp; Technology</i>, 59(35), 18687&ndash;18695. <a href="https://doi.org/10.1021/acs.est.5c06682">doi:10.1021/acs.est.5c06682</a></p>
       </div>
     </div>
-    <div class="home-grid home-grid--two project__figures">
+    <div class="project__figures project__figures--single">
       <figure class="home-figure">
         <a href="{{ base_path }}/images/research/research-hypoxia.png"><img src="{{ base_path }}/images/research/research-hypoxia.png" alt="Schematic of hypoxia formation in the Pearl River Estuary coastal transition zone"></a>
         <figcaption>Hypoxia formation in the Pearl River Estuary coastal transition zone, driven by wind, currents, and biogeochemical cycling.</figcaption>

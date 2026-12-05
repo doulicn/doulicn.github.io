@@ -227,6 +227,23 @@
   padding: 0.5rem;
 }
 
+/* Project figures keep their natural aspect ratio */
+.project__figures {
+  align-items: start;
+}
+
+.project__figures .home-figure img {
+  height: auto;
+  max-height: 32rem;
+  padding: 0.5rem;
+}
+
+.project__figures--single {
+  max-width: 36rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .home-figure a img {
   transition: box-shadow 0.2s ease;
 }
