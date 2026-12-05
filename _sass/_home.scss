@@ -265,15 +265,25 @@
 }
 
 .project__figures--row .home-figure {
-  flex: var(--ar, 1) 1 0;
+  display: block;          /* the theme makes <figure> a flex box; undo it */
+  flex: var(--ar, 1) 1 0%;
   min-width: 0;
+  margin: 0;
+}
+
+.project__figures--row .home-figure > a {
+  display: block;
+  width: 100%;
 }
 
 .project__figures.project__figures--row .home-figure img {
+  display: block;
   width: 100%;
   height: auto;
   max-height: none;
+  margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 .home-figure a img {
@@ -287,6 +297,11 @@
 @media (max-width: 900px) {
   .project__figures--row {
     flex-direction: column;
+  }
+
+  .project__figures--row .home-figure {
+    flex: none;
+    width: 100%;
   }
 
   .home-hero,
