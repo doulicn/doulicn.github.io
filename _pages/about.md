@@ -15,7 +15,8 @@ redirect_from:
   <div class="home-hero__copy">
     <p class="home-eyebrow">Academic Website</p>
     <h1>Dou Li</h1>
-    <p class="home-lead">Postdoctoral Scholar, Department of Atmospheric and Oceanic Sciences, University of California, Los Angeles. </p>
+    <p class="home-lead">Postdoctoral Scholar </p>
+     <p class="home-lead"> Department of Atmospheric and Oceanic Sciences, University of California, Los Angeles. </p>
     <div class="home-actions">
       <a class="btn btn--primary" href="#projects">Featured Research</a>
       <a class="btn btn--inverse" href="{{ base_path }}/publications/">Publications</a>
